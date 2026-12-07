@@ -60,7 +60,3 @@ Only one engine, controlled synthetic inputs, and one hosted Linux environment w
 2. Hopcroft, Motwani, and Ullman, *Introduction to Automata Theory, Languages, and Computation*, 3rd ed., 2006.
 3. Ken Thompson, “Regular Expression Search Algorithm,” *Communications of the ACM* 11(6), 1968, 419–422. https://doi.org/10.1145/363347.363387
 4. Python Software Foundation, [re — Regular expression operations](https://docs.python.org/3/library/re.html).
-
-## Academic transparency
-
-The original project materials, code development, experiments, analysis, and drafting involved AI assistance. Review your course syllabus and describe that assistance as required. The archived measurements were obtained in a hosted execution environment, not on the student's personal computer.
