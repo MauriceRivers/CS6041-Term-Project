@@ -31,7 +31,7 @@ python regex_experiment.py
 python plot_results.py
 ```
 
-Run `python3` instead of `python` if necessary. Open SVG plots in any browser and the CSV in a spreadsheet. **Back up `results/timings.csv` before rerunning**: the script overwrites the archived file with new measurements from your machine.
+Run `python3` instead of `python` if necessary. Open SVG plots in any browser and the CSV in a spreadsheet. Back up `results/timings.csv` before rerunning: the script overwrites the archived file with new measurements from your machine.
 
 ## Experiment
 
@@ -48,11 +48,11 @@ Inputs for the potentially expensive cases are intentionally short to keep the t
 
 ## Observations from the archived run
 
-The largest simple successful match (n=10,000) took **0.002894 ms**; the failed simple case at n=10,000 took **0.008282 ms**. The nested-quantifier case increased from **0.000641 ms** (n=4) to **8.152619 ms** (n=18). Ambiguous alternation reached **6.260079 ms** at n=24. This is consistent with costly backtracking on rejected inputs. Small elapsed times are noisy; the experiment does not measure internal engine state transitions or prove an asymptotic bound.
+The largest simple successful match (n=10,000) took 0.002894 ms the failed simple case at n=10,000 took 0.008282 ms. The nested-quantifier case increased from 0.000641 ms (n=4) to 8.152619 ms (n=18). Ambiguous alternation reached 6.260079 ms at n=24. This is consistent with costly backtracking on rejected inputs. Small elapsed times are noisy; the experiment does not measure internal engine state transitions or prove an asymptotic bound.
 
 ## Limits and reproducibility
 
-Only one engine, controlled synthetic inputs, and one hosted Linux environment were tested. CPU scheduling, runtime version, timer overhead, and pattern optimizations affect exact results. The archived final run used **Python 3.13.5, Linux x86-64**. No raw per-trial timings, confidence intervals, randomized test order, or comparison against another engine were collected. The four automated tests verify the data and program behavior, **not** the exact performance values.
+Only one engine, controlled synthetic inputs, and one hosted Linux environment were tested. CPU scheduling, runtime version, timer overhead, and pattern optimizations affect exact results. The archived final run used Python 3.13.5, Linux x86-64. No raw per-trial timings, confidence intervals, randomized test order, or comparison against another engine were collected. The four automated tests verify the data and program behavior, not the exact performance values.
 
 ## Sources
 
