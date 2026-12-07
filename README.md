@@ -18,7 +18,6 @@ DFAs and NFAs recognize regular languages. A DFA can process a string with one t
 - `plot_results.py` — regenerates four SVG graphs from `results/timings.csv`.
 - `test_regex_experiment.py` — checks match behavior, selected language equivalences, timing function, and CSV consistency.
 - `results/timings.csv` — archived final-report measurements, **24 configurations / 168 timed calls**.
-- `results/november_timings.csv` — earlier measurements retained for provenance.
 - `results/environment.txt` — Python and platform recorded for the archived final run.
 - `results/*.svg` — figures generated from the final CSV.
 
